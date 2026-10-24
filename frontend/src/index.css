@@ -223,3 +223,6 @@ button.small { padding: 6px 10px; font-size: 0.85rem; }
 .card-actions select { flex: 1; min-width: 0; padding: 6px; font-size: 0.8rem; }
 
 .empty { color: var(--muted); font-size: 0.85rem; text-align: center; margin: 12px 0; }
+.page { max-width: 1280px; }
+
+.board { grid-template-columns: repeat(6, minmax(170px, 1fr)); }

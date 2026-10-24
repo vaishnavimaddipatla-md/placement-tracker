@@ -9,7 +9,7 @@ A full-stack web application that helps students track job applications across e
 
 Built with a FastAPI backend, a React frontend and secure JWT authentication.
 
-> **Status:** backend API, login, applications dashboard and analytics are complete. The pipeline board, tests and deployment are in progress (see the roadmap below).
+> **Status:** backend API, login, applications dashboard, analytics, pipeline board and automated tests are complete. Deployment is being finalised (see the roadmap below).
 
 ## Features
 
@@ -19,15 +19,15 @@ Built with a FastAPI backend, a React frontend and secure JWT authentication.
 - Full CRUD for job applications (company, role, location, link, notes, status)
 - Search by company or role, filter by status, and pagination
 - Stage history: every status change is recorded, which powers the analytics
-- React login and signup page connected to the API, with token-based sessions
-- Applications dashboard: add, list, search, filter by status, change status and delete
+- React login and signup connected to the API, with token-based sessions
+- Drag-and-drop pipeline board with Board and List views
 - Analytics dashboard with summary cards and a chart of applications per stage
+- 14 automated pytest tests covering authentication, CRUD, data isolation and analytics
+- Secrets and database settings loaded from environment variables
 
 **In progress**
-- Pipeline board to move applications between stages
+- Live deployment (Neon, Render, Vercel)
 - Edit form for notes, dates and job links
-- Email reminders for interviews and follow-ups
-- Automated tests and live deployment
 
 ## Tech stack
 
@@ -117,8 +117,8 @@ Open `http://localhost:5173` in your browser.
 - The JWT secret is read from the `SECRET_KEY` environment variable and is never committed to the repository.
 
 ## Screenshots
-<img width="1662" height="922" alt="Screenshot 2026-10-01 203444" src="https://github.com/user-attachments/assets/49b5edbe-ac5e-4fc4-8463-d352cb818942" />
 
+![Pipeline board and analytics](screenshots/board.png)
 
 
 ## Roadmap
@@ -128,7 +128,7 @@ Open `http://localhost:5173` in your browser.
 - [x] Stage history tracking
 - [x] React login and signup
 - [x] Applications list, add form, search and status change
-- [ ] Pipeline board
+- [x] Pipeline board
 - [x] Analytics dashboard
 - [ ] Email reminders
 - [x] Automated tests  (pytest)
