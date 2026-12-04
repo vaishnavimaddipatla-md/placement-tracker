@@ -3,13 +3,15 @@
 
 **Live demo:** https://placement-tracker-delta-ruby.vercel.app
 
+> The backend runs on a free Render instance, so the first request after a period of inactivity can take about 30 seconds.
+
 > The backend runs on a free Render instance, so the first request after a period of inactivity can take about 30 seconds to wake up.
 
 A full-stack web application that helps students track job applications across every stage of the hiring process: Wishlist, Applied, Online Test, Interview, Offer and Rejected.
 
 Built with a FastAPI backend, a React frontend and secure JWT authentication.
 
-> **Status:** backend API, login, applications dashboard, analytics, pipeline board and automated tests are complete. Deployment is being finalised (see the roadmap below).
+> **Status:** all core features are complete and deployed: authentication, applications API, analytics dashboard, pipeline board, automated tests and live deployment.
 
 ## Features
 
@@ -119,6 +121,8 @@ Open `http://localhost:5173` in your browser.
 ## Screenshots
 
 ![Pipeline board and analytics](screenshots/board.png)
+
+
 
 
 ## Roadmap
